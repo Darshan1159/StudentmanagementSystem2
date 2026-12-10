@@ -167,7 +167,7 @@ frontend/index.html
 
 ## 👨‍💻 Author
 
-**B Prasad**
+**Y.Gurudarshan**
 
 ---
 
